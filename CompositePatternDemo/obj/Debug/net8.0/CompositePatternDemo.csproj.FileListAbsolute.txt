@@ -1,0 +1,14 @@
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\bin\Debug\net8.0\CompositePatternDemo.exe
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\bin\Debug\net8.0\CompositePatternDemo.deps.json
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\bin\Debug\net8.0\CompositePatternDemo.runtimeconfig.json
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\bin\Debug\net8.0\CompositePatternDemo.dll
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\bin\Debug\net8.0\CompositePatternDemo.pdb
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.GeneratedMSBuildEditorConfig.editorconfig
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.AssemblyInfoInputs.cache
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.AssemblyInfo.cs
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.csproj.CoreCompileInputs.cache
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.dll
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\refint\CompositePatternDemo.dll
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.pdb
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\CompositePatternDemo.genruntimeconfig.cache
+E:\DEMO\Github\CompositePatternDemo\CompositePatternDemo\obj\Debug\net8.0\ref\CompositePatternDemo.dll
